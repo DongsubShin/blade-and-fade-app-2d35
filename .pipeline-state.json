@@ -1,0 +1,52 @@
+{
+  "projectDir": "/Users/dongsub/Documents/Potential/projects/hire-agent/agent-house-bot/generated/blade-and-fade-app-e616c668",
+  "orderId": "a4196593-484c-4678-8805-4c9d40d6119e",
+  "input": {
+    "app_name": "blade-and-fade-app",
+    "features": [
+      "booking",
+      "walk-in-queue",
+      "client-crm",
+      "sms-reminders",
+      "loyalty",
+      "analytics-full",
+      "commission-tracking",
+      "payments"
+    ],
+    "business_info": {
+      "name": "Blade & Fade",
+      "address": "Austin, TX",
+      "barber_count": 8,
+      "booking_system": "Square Appointments"
+    },
+    "design_preferences": {
+      "custom_colors": "black and gold",
+      "primary_color": "#1A1A1A",
+      "secondary_color": "#C9A84C"
+    },
+    "message": "Generating your project plan now — this covers everything: booking engine, walk-in queue, CRM, SMS reminders, loyalty program, full analytics, and commission tracking with your 60/40 and 70/30 splits.",
+    "stop_after": "prd"
+  },
+  "completedPhases": [
+    "init",
+    "prd",
+    "design",
+    "database",
+    "backend",
+    "frontend",
+    "integrate",
+    "verify-build"
+  ],
+  "phaseResults": [
+    "Setting up your project: Scaffolded 11 files",
+    "Generating your requirements document: Generated PRD: blade-and-fade-app_PRD_260310.md (12149 chars). Sent to client for review.",
+    "Designing your pages: Generated 2 HTML designs: User App, Admin Dashboard",
+    "Setting up your data storage: Generated 12 database files (entities + migration)",
+    "Building the backend: Generated 14 backend files (controllers, services, DTOs)",
+    "Building the user interface: Generated 8 frontend files (pages, components, hooks)",
+    "Wiring frontend to backend APIs: Integration included in frontend build",
+    "Verifying your app builds correctly: BUILD VERIFICATION FAILED: Backend build failed: Command failed: npm run build\n\u001b[96msrc/app.module.ts\u001b[0m:\u001b[93m1\u001b[0m:\u001b[93m24\u001b[0m - \u001b[91merror\u001b[0m\u001b[90m TS2307: \u001b[0mCannot find module '@nestjs/common' or its corresponding type declarations.\n\n\u001b[7m1\u001b[0m; Frontend build failed: Command failed: npm run build"
+  ],
+  "createdAt": "2026-03-10T05:05:56.464Z",
+  "updatedAt": "2026-03-10T05:14:05.462Z"
+}

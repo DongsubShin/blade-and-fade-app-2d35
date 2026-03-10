@@ -1,0 +1,23 @@
+{
+  "projectId": "211a37f4",
+  "appName": "blade-and-fade-app",
+  "businessName": "Blade & Fade",
+  "features": [
+    "booking",
+    "walk-in-queue",
+    "client-crm",
+    "sms-reminders",
+    "loyalty",
+    "analytics-full",
+    "commission-tracking",
+    "payments"
+  ],
+  "businessInfo": {
+    "name": "Blade & Fade",
+    "address": "Austin, TX",
+    "barber_count": 8,
+    "booking_system": "Square Appointments"
+  },
+  "generatedDir": "/Users/dongsub/Documents/Potential/projects/hire-agent/agent-house-bot/generated/blade-and-fade-app-e616c668",
+  "createdAt": "2026-03-10T05:06:26.044Z"
+}
